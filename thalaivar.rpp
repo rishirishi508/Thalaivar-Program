@@ -1,0 +1,49 @@
+hai
+
+  sollu "Vanakkam da mapla! "
+  sollu "Welcome to Rajini Programming Language – Professional Edition "
+
+  set name = "Developer"
+  set age = 21
+  set experience = 2
+
+  sollu "Profile Loaded Successfully "
+  sollu "Name: " , name
+  sollu "Experience: " , experience , " years"
+
+  super if age >= 18
+    punch "Thalaivaa! You are eligible to enter the coding arena "
+  else
+    punch "Innum konjam wait pannunga boss "
+  thalaivar mudhalvar
+
+  set skills = ["JavaScript", "MERN", "Flutter", "Blockchain"]
+
+  sollu "Evaluating Skills..."
+  style repeat 1 times
+    punch "Skills Loaded Successfully "
+  mudiyu
+
+  for skill in skills
+    punch "Mastering Skill: " , skill , " "
+  mudiyu
+
+  set projects = 5
+
+  super if projects >= 3
+    punch "Performance: Vera Level "
+  else
+    punch "Performance: Improve pannunga "
+  thalaivar mudhalvar
+
+  style repeat 3 times
+    sollu "Style-la code pannunga, Success automatic-ah follow aagum "
+  mudiyu
+
+
+  sollu "Program Execution Completed Successfully "
+  sollu "Magizhchi! Keep Learning, Keep Growing "
+
+  sollu "Anbudan ❤️"
+
+mudiyu
